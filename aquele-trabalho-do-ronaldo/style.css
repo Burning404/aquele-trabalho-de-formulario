@@ -1,0 +1,245 @@
+:root {
+    --cor-fundo: #f8f9ff;
+    --cor-card: #ffffff;
+    --cor-primaria: #0056d6;
+    --cor-primaria-hover: #0043a8;
+    --cor-texto: #1e293b;
+    --cor-texto-mutado: #64748b;
+    --cor-borda: #cbd5e1;
+    --raio-borda: 12px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+
+
+.topo {
+    background-color: var(--cor-card);
+    border-bottom: 1px solid #e8ecf3;
+    padding: 18px 42px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icone {
+    background-color: var(--cor-primaria);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 10px;
+}
+
+.logo-texto {
+    color: var(--cor-primaria);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+
+
+.principal {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.card {
+    background-color: var(--cor-card);
+    padding: 38px 33px 26px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 440px;
+    margin: auto;
+    box-shadow: 0 10px 30px rgba(30, 41, 59, 0.06);
+}
+
+.card-icone {
+    background-color: #eaf1fd;
+    color: var(--cor-primaria);
+    font-weight: 700;
+    font-size: 16px;
+    width: 56px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cor-texto);
+    margin: 0 0 6px;
+}
+
+h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--cor-texto);
+    margin: 22px 0 10px;
+}
+
+.continuar {
+    text-align: center;
+    color: var(--cor-texto-mutado);
+    font-size: 14px;
+    margin: 0 0 8px;
+}
+
+label {
+    display: block;
+}
+
+
+
+
+#usuario,
+#senha {
+    width: 100%;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-borda);
+    padding: 13px 15px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--cor-texto);
+    background-color: var(--cor-card);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#usuario::placeholder,
+#senha::placeholder {
+    color: var(--cor-texto-mutado);
+}
+
+#usuario:focus,
+#senha:focus {
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 3px rgba(0, 86, 214, 0.15);
+}
+
+
+
+
+.opcoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0 20px;
+}
+
+.lembrar-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.lembrar-label input {
+    margin: 0;
+    width: 15px;
+    height: 15px;
+}
+
+.lembrardemim {
+    color: var(--cor-texto-mutado);
+    font-size: 13px;
+}
+
+.esqueceu {
+    text-decoration: none;
+    color: var(--cor-primaria);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.esqueceu:hover,
+.criarconta:hover {
+    color: var(--cor-primaria-hover);
+}
+
+
+
+.entrar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    color: white;
+    border-radius: var(--raio-borda);
+    padding: 15px;
+    width: 100%;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.entrar:hover {
+    background-color: var(--cor-primaria-hover);
+}
+
+
+
+
+.rodape-card {
+    border-top: 1px solid #eef1f6;
+    margin-top: 24px;
+    padding-top: 16px;
+}
+
+.sem-conta {
+    text-align: center;
+    color: var(--cor-texto-mutado);
+    font-size: 14px;
+    margin: 0;
+}
+
+.criarconta {
+    text-decoration: none;
+    color: var(--cor-primaria);
+    font-weight: 600;
+}
+
+
+
+.rodape {
+    background-color: var(--cor-card);
+    border-top: 1px solid #e8ecf3;
+    padding: 18px 20px;
+    text-align: center;
+}
+
+.rodape p {
+    margin: 0;
+    color: var(--cor-texto-mutado);
+    font-size: 13px;
+}
